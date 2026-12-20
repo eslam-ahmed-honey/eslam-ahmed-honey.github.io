@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eslam-ahmed-honey.github.io/sitemap.xml
