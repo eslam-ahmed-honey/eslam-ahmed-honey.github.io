@@ -35,3 +35,6 @@
 .foot .btn-call:hover{background:rgba(246,196,83,.12)}
 .contact .btn-call{background:rgba(43,26,10,.09);border-color:rgba(43,26,10,.32);color:var(--brown)}
 .contact .btn-call:hover{background:rgba(43,26,10,.16)}
+.btn-call{vertical-align:middle}
+.contact .btn-call{margin-top:0}
+.contact .btn-big{vertical-align:middle}
