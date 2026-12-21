@@ -21,7 +21,7 @@
 <meta name="theme-color" content="#2b1a0a">
 <link rel="preload" href="fonts/cairo-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/cairo-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=20">
+<link rel="stylesheet" href="style.css?v=21">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -29,9 +29,24 @@
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://eslam-ahmed-honey.github.io/" },
-        { "@type": "ListItem", "position": 2, "name": "المنتجات", "item": "https://eslam-ahmed-honey.github.io/#products" },
-        { "@type": "ListItem", "position": 3, "name": "عسل برسيم", "item": "https://eslam-ahmed-honey.github.io/asal-barsim.html" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "الرئيسية",
+          "item": "https://eslam-ahmed-honey.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "المنتجات",
+          "item": "https://eslam-ahmed-honey.github.io/#products"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "عسل برسيم",
+          "item": "https://eslam-ahmed-honey.github.io/asal-barsim.html"
+        }
       ]
     },
     {
@@ -40,8 +55,49 @@
       "url": "https://eslam-ahmed-honey.github.io/asal-barsim.html",
       "name": "عسل برسيم طبيعي في مصر | مناحل عزة الإسلام",
       "inLanguage": "ar",
-      "about": { "@type": "Product", "name": "عسل برسيم", "category": "عسل نحل", "brand": { "@type": "Brand", "name": "مناحل عزة الإسلام" } },
-      "isPartOf": { "@id": "https://eslam-ahmed-honey.github.io/#website" }
+      "about": {
+        "@id": "https://eslam-ahmed-honey.github.io/asal-barsim.html#product"
+      },
+      "isPartOf": {
+        "@id": "https://eslam-ahmed-honey.github.io/#website"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://eslam-ahmed-honey.github.io/asal-barsim.html#product",
+      "name": "عسل برسيم",
+      "description": "عسل برسيم من مناحل عزة الإسلام. متاح نص كيلو وكيلو. لو بتدور على عسل برسيم في مصر أو الإسكندرية، ده العسل اللي بتدور عليه.",
+      "image": [
+        "https://eslam-ahmed-honey.github.io/img/plain.webp"
+      ],
+      "category": "عسل نحل",
+      "brand": {
+        "@type": "Brand",
+        "name": "مناحل عزة الإسلام"
+      },
+      "url": "https://eslam-ahmed-honey.github.io/asal-barsim.html",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "نص كيلو",
+          "price": "100",
+          "priceCurrency": "EGP",
+          "url": "https://eslam-ahmed-honey.github.io/asal-barsim.html",
+          "seller": {
+            "@id": "https://eslam-ahmed-honey.github.io/#business"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "كيلو",
+          "price": "200",
+          "priceCurrency": "EGP",
+          "url": "https://eslam-ahmed-honey.github.io/asal-barsim.html",
+          "seller": {
+            "@id": "https://eslam-ahmed-honey.github.io/#business"
+          }
+        }
+      ]
     }
   ]
 }
