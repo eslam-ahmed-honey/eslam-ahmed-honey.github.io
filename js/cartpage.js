@@ -113,7 +113,16 @@
     if (rev) rev.disabled = !items.length;
   }
 
-  function render() { renderItems(); renderTotals(); renderReview(); }
+  function render() {
+    renderItems(); renderTotals(); renderReview();
+    /* with items in the cart, keep the total and the next button right under the list */
+    var bar = document.querySelector('#panel1 .flow-bar');
+    var box = $('#itemsBox');
+    if (bar && box) {
+      if (items.length) { if (bar.previousElementSibling !== box) box.after(bar); }
+      else { if (bar !== document.querySelector('#panel1').lastElementChild) document.querySelector('#panel1').appendChild(bar); }
+    }
+  }
 
   /* ---------- step navigation ---------- */
   function goStep(n) {
