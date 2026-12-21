@@ -342,3 +342,28 @@ p{line-height:1.9}
 .lbx-next{left:14px}
 .lbx-x:hover,.lbx-prev:hover,.lbx-next:hover{background:rgba(255,255,255,.26)}
 @media(max-width:520px){.lbx-prev,.lbx-next{width:40px;height:40px;font-size:24px}.lbx-x{width:40px;height:40px;font-size:22px}}
+
+/* أزرار المشاركة في صفحات الأنواع */
+.share-row{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0}
+.share-btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:999px;border:1px solid rgba(201,130,10,.45);background:#fff;color:#7a4a12;font:inherit;font-size:.95rem;font-weight:700;cursor:pointer;transition:.18s}
+.share-btn:hover{background:#fff6e0;border-color:#c9820a}
+.share-btn.wa{background:#25d366;border-color:#1eb457;color:#0b2e18}
+.share-btn.wa:hover{background:#1fc25c}
+.share-btn.is-copied{background:#e8f7ea;border-color:#4caf50;color:#1b5e20}
+
+/* جدول مقارنة الأنواع */
+.compare{background:#fffdf6}
+.cmp-wrap{overflow-x:auto;margin-top:22px;-webkit-overflow-scrolling:touch}
+.cmp{width:100%;border-collapse:separate;border-spacing:0;min-width:760px;font-size:.95rem;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 12px 30px rgba(74,46,18,.12)}
+.cmp thead th{background:#4a2e12;color:#ffe9bd;font-weight:800;text-align:right;padding:14px 16px;white-space:nowrap}
+.cmp tbody th{text-align:right;padding:14px 16px;background:#fff8e7;white-space:nowrap;font-size:1rem}
+.cmp tbody th a{color:#7a4a12;text-decoration:none;border-bottom:1px solid rgba(201,130,10,.4)}
+.cmp tbody td{padding:14px 16px;border-top:1px solid #f0e4cc;color:#4a3520;line-height:1.7;vertical-align:top}
+.cmp tbody tr:nth-child(even) td{background:#fffdf8}
+@media(max-width:620px){.cmp{min-width:680px;font-size:.9rem}.cmp thead th,.cmp tbody th,.cmp tbody td{padding:11px 12px}}
+
+.cmp-link{margin-top:10px}
+.cmp-link a{display:inline-block;color:#7a4a12;font-weight:800;text-decoration:none;border-bottom:2px solid rgba(201,130,10,.45);padding-bottom:2px}
+.cmp-link a:hover{border-bottom-color:#c9820a}
+.share-btn.lnk{background:#fff8e7;border-color:rgba(201,130,10,.35);color:#7a4a12;text-decoration:none}
+.share-btn.lnk:hover{background:#fff2d6}
