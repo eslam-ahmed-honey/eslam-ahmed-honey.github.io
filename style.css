@@ -2,3 +2,7 @@
 .credits ul{margin:6px 0 0;padding-inline-start:18px}
 .credits a{color:#8a5a12}
 .api-item figcaption small{display:block;font-size:.72rem;opacity:.7}
+.foot-soc{margin-top:14px}
+.foot-soc h4{margin:0 0 6px;font-size:.9rem}
+.foot-soc .soc{display:block;font-size:.88rem;line-height:1.7;color:inherit;text-decoration:underline}
+.foot-soc .soc[hidden]{display:none}
