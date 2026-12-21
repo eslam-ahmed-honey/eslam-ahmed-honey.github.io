@@ -105,7 +105,7 @@ details p{padding:0 22px 20px;color:var(--brown2)}
 .contact h2{color:var(--brown)}
 .lead2{margin:0 0 26px;font-size:1.15rem;color:var(--brown)}
 .contact .btn-big{box-shadow:0 14px 30px rgba(43,26,10,.35)}
-.foot{background:var(--brown);color:#e9d6ad;padding:56px 0 26px;font-size:var(--fs-sm)}
+.foot{background:var(--brown);color:#e9d6ad;padding:56px 0 104px;font-size:var(--fs-sm)}
 /* fab */
 .fab{position:fixed;z-index:60;bottom:18px;inset-inline-start:18px;display:flex;align-items:center;gap:10px;background:#25d366;color:#fff;font-weight:800;padding:12px 20px 12px 18px;border-radius:999px;box-shadow:0 10px 26px rgba(0,0,0,.35);animation:pulse 2.4s infinite}
 .fab span{font-size:.98rem}
@@ -291,7 +291,7 @@ p{line-height:1.9}
 @media(max-width:760px){
   .mbar{display:flex}
   .fab,.cart-fab{display:none!important}
-  body{padding-bottom:78px}
+  .foot{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
   .cart-panel{bottom:0}
 }
 /* hero: first screen holds the two buttons without scrolling on phones */
@@ -315,7 +315,7 @@ p{line-height:1.9}
 @media(max-width:760px){.nav .btn:not(.btn-ghost){display:none}.nav{padding:10px 4%}.brand{font-size:1rem}}
 /* hero on phones: taller photo, content centred, face in frame */
 @media(max-width:859px){
-  .hero{min-height:min(78svh,660px);align-items:center}
+  .hero{min-height:min(72svh,620px);align-items:center}
   .hero-pic img{object-position:50% 16%}
   .hero-pic::after{background:linear-gradient(180deg,rgba(24,12,2,.5) 0%,rgba(24,12,2,.42) 40%,rgba(24,12,2,.86) 100%)}
 }
