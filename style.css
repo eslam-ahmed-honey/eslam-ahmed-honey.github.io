@@ -24,3 +24,14 @@
 @media(max-width:640px){.qr-wrap{flex-direction:column;text-align:center;padding:20px 16px}.qr-text{text-align:center}}
 .contact .btn-review{background:var(--brown);color:var(--gold2);border-color:rgba(43,26,10,.25)}
 .contact .btn-review:hover{background:#1a0f05}
+
+/* call button, beside WhatsApp */
+.btn-call{display:inline-flex;align-items:center;gap:8px;margin-top:10px;padding:10px 18px;border-radius:999px;background:#f6efe2;color:var(--brown);border:1.5px solid rgba(43,26,10,.2);font-weight:700;text-decoration:none;transition:.2s}
+.btn-call:hover{background:#eee0c8}
+.btn-call svg{flex:0 0 auto}
+.btn-call .call-num{display:none;font-weight:600;opacity:.75}
+@media(min-width:641px){.btn-call .call-num{display:inline}}
+.foot .btn-call{background:transparent;border-color:rgba(246,196,83,.38);color:#f3e6c8}
+.foot .btn-call:hover{background:rgba(246,196,83,.12)}
+.contact .btn-call{background:rgba(43,26,10,.09);border-color:rgba(43,26,10,.32);color:var(--brown)}
+.contact .btn-call:hover{background:rgba(43,26,10,.16)}
