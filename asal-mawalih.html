@@ -81,6 +81,26 @@ gtag('config', 'G-MFR267HT0B');
         <li><span>نص كيلو</span><b>150 جنيه</b></li>
         <li><span>كيلو</span><b>300 جنيه</b></li>
       </ul>
+
+      <div class="order" data-product="mawalih">
+        <div class="ord-row">
+          <span class="lbl">نص كيلو <small>150 جنيه</small></span>
+          <div class="qty">
+            <button type="button" data-step="-1" data-w="half" aria-label="تقليل نص كيلو">−</button>
+            <input type="number" inputmode="numeric" min="0" max="99" value="0" data-weight="half" aria-label="كمية نص كيلو">
+            <button type="button" data-step="1" data-w="half" aria-label="زيادة نص كيلو">+</button>
+          </div>
+        </div>
+        <div class="ord-row">
+          <span class="lbl">كيلو <small>300 جنيه</small></span>
+          <div class="qty">
+            <button type="button" data-step="-1" data-w="kilo" aria-label="تقليل كيلو">−</button>
+            <input type="number" inputmode="numeric" min="0" max="99" value="0" data-weight="kilo" aria-label="كمية كيلو">
+            <button type="button" data-step="1" data-w="kilo" aria-label="زيادة كيلو">+</button>
+          </div>
+        </div>
+        <button class="btn add-btn" type="button" data-add>ضيف للطلب</button>
+      </div>
       <!-- مكان بيانات التواصل: يتضاف لما إسلام يقرر (تليفون / واتساب) -->
       <p class="p-note">التفاصيل والطلب من <a href="index.html">الصفحة الرئيسية</a>.</p>
     </div>
@@ -114,5 +134,6 @@ gtag('config', 'G-MFR267HT0B');
     <span>جميع الحقوق محفوظة</span>
   </div>
 </footer>
+<script src="cart.js" defer></script>
 </body>
 </html>
