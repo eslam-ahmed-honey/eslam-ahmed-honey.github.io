@@ -9,3 +9,16 @@
 .api-video{margin:22px auto 0;max-width:430px;background:#fff;border:1px solid rgba(201,130,10,.2);border-radius:18px;padding:10px;box-shadow:0 10px 24px rgba(74,46,18,.1)}
 .api-video video{display:block;width:100%;height:auto;border-radius:12px;background:#12100c}
 .api-video figcaption{margin-top:8px;text-align:center;font-size:.86rem;color:#6b4a1e}
+
+/* Google review invite */
+.btn-review{display:inline-flex;align-items:center;gap:9px;margin-top:14px;padding:12px 22px;border-radius:999px;background:var(--gold2);color:var(--brown);font-weight:800;text-decoration:none;border:1.5px solid rgba(43,26,10,.1);transition:.2s}
+.btn-review:hover{background:#f0b53a}
+.btn-review svg{flex:0 0 auto}
+.qr-wrap{display:flex;gap:24px;align-items:center;justify-content:center;flex-wrap:wrap;background:#fff;border-radius:18px;padding:22px;box-shadow:0 10px 24px rgba(74,46,18,.13);max-width:780px;margin:18px auto 0;text-align:start}
+.qr-wrap img{width:180px;height:180px;display:block;border-radius:10px}
+.qr-text{flex:1 1 280px}
+.qr-text b{display:block;font-size:1.14rem;margin-bottom:8px}
+.qr-text p{margin:0 0 14px;color:var(--brown2)}
+.qr-dl{display:inline-block;margin-top:14px;padding:11px 20px;border-radius:999px;border:1.5px solid rgba(201,130,10,.45);color:var(--brown);font-weight:700;text-decoration:none;transition:.2s}
+.qr-dl:hover{background:var(--gold2);border-color:var(--gold2)}
+@media(max-width:640px){.qr-wrap{flex-direction:column;text-align:center;padding:20px 16px}.qr-text{text-align:center}}
