@@ -206,13 +206,17 @@ details p{padding:0 22px 20px;color:var(--brown2)}
 .guarantee h2{color:var(--gold2)}
 .g-card{background:rgba(255,248,231,.08);border:1px solid rgba(246,196,83,.35);border-radius:18px;padding:22px;max-width:680px;margin:18px auto 0;line-height:1.95}
 .g-card b{color:var(--gold2)}
-/* apiary gallery placeholders */
+/* apiary: real photos from the farm */
 .apiary{background:#fff}
-.api-grid{display:grid;gap:14px;margin-top:22px;grid-template-columns:repeat(2,1fr)}
-@media(min-width:800px){.api-grid{grid-template-columns:repeat(4,1fr)}}
-.api-tile{aspect-ratio:4/3;border-radius:16px;border:2px dashed rgba(201,130,10,.5);background:#fffdf6;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:14px;font-size:.9rem;color:#7a5a2a}
-.api-tile span{font-size:1.6rem;line-height:1}
-.api-note{text-align:center;font-size:.88rem;opacity:.75;margin-top:12px}
+.api-hero{margin:0 0 18px;border-radius:var(--r);overflow:hidden;background:#fff;box-shadow:0 18px 40px rgba(74,46,18,.18)}
+.api-hero img{display:block;width:100%;height:auto;max-height:540px;object-fit:cover}
+.api-hero figcaption{padding:12px 18px;font-size:var(--fs-sm);color:var(--brown2);background:#fff}
+.api-grid{display:grid;gap:16px;margin-top:18px}
+@media(min-width:620px){.api-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:960px){.api-grid{grid-template-columns:repeat(3,1fr)}}
+.api-item{margin:0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 10px 24px rgba(74,46,18,.13);display:flex;flex-direction:column}
+.api-item img{display:block;width:100%;aspect-ratio:4/3.3;object-fit:cover}
+.api-item figcaption{padding:11px 15px;font-size:var(--fs-sm);color:var(--brown2);line-height:1.7;flex:1}
 /* english */
 .enpage{direction:ltr}
 .enpage .article,.enpage .crumbs{text-align:left}
