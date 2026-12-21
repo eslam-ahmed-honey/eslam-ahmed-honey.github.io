@@ -31,11 +31,11 @@
   toast.hidden = true;
   document.body.appendChild(toast);
   var toastTimer = null;
-  function showToast(text) {
-    toast.innerHTML = '<span>' + text + '</span><a href="' + CART_PAGE + '">شوف السلة</a>';
+  function showToast(text, ms) {
+    toast.innerHTML = '<span>' + text + '</span><a href="' + CART_PAGE + '">شوف الطلب</a>';
     toast.hidden = false;
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(function () { toast.hidden = true; }, 5000);
+    toastTimer = setTimeout(function () { toast.hidden = true; }, ms || 5000);
   }
 
   function render() {
@@ -50,47 +50,50 @@
   var mcart = document.querySelector('.mbar-cart');
   if (mcart) mcart.addEventListener('click', function () { window.location.href = CART_PAGE; });
 
-  /* quantity controls on product pages */
+  /* quantity controls on product pages: the stepper IS the cart */
+  function findItem(pid, w) {
+    for (var i = 0; i < items.length; i++) { if (items[i].p === pid && items[i].w === w) return items[i]; }
+    return null;
+  }
+  function qtyOf(pid, w) { var it = findItem(pid, w); return it ? it.q : 0; }
+  function setQty(pid, w, q) {
+    q = parseInt(q, 10);
+    if (isNaN(q) || q < 0) q = 0;
+    if (q > 99) q = 99;
+    var it = findItem(pid, w);
+    if (q === 0) { if (it) items.splice(items.indexOf(it), 1); }
+    else if (it) { it.q = q; }
+    else { items.push({ p: pid, w: w, q: q }); }
+    save(items); render();
+    return q;
+  }
+
   document.querySelectorAll('.order').forEach(function (box) {
     var pid = box.getAttribute('data-product');
     if (!P[pid]) return;
     box.querySelectorAll('input[data-weight]').forEach(function (inp) {
+      var w = inp.getAttribute('data-weight');
+      inp.value = qtyOf(pid, w);
       inp.addEventListener('input', function () {
         var v = parseInt(inp.value, 10);
         if (isNaN(v) || v < 0) v = 0;
-        inp.value = v;
+        var before = qtyOf(pid, w);
+        var now = setQty(pid, w, v);
+        if (now !== v) inp.value = now;
+        if (now > before) showToast('اتضاف للطلب', 2200);
       });
+      inp.addEventListener('blur', function () { inp.value = qtyOf(pid, w); });
     });
     box.querySelectorAll('[data-step]').forEach(function (b) {
       b.addEventListener('click', function () {
-        var inp = box.querySelector('input[data-weight="' + b.getAttribute('data-w') + '"]');
-        if (!inp) return;
-        var v = parseInt(inp.value, 10) || 0;
-        v += parseInt(b.getAttribute('data-step'), 10);
-        if (v < 0) v = 0;
-        if (v > 99) v = 99;
-        inp.value = v;
+        var w = b.getAttribute('data-w');
+        var cur = qtyOf(pid, w);
+        var next = cur + parseInt(b.getAttribute('data-step'), 10);
+        next = setQty(pid, w, next);
+        var inp = box.querySelector('input[data-weight="' + w + '"]');
+        if (inp) inp.value = next;
+        if (next > cur) showToast('اتضاف للطلب', 2200);
       });
-    });
-    var addBtn = box.querySelector('[data-add]');
-    if (addBtn) addBtn.addEventListener('click', function () {
-      var added = 0;
-      box.querySelectorAll('input[data-weight]').forEach(function (inp) {
-        var w = inp.getAttribute('data-weight');
-        var q = parseInt(inp.value, 10) || 0;
-        if (q < 1) return;
-        var found = null;
-        for (var i = 0; i < items.length; i++) { if (items[i].p === pid && items[i].w === w) { found = items[i]; break; } }
-        if (found) found.q += q; else items.push({ p: pid, w: w, q: q });
-        added += q;
-        inp.value = 0;
-      });
-      if (added) {
-        save(items); render();
-        showToast('اتضاف للسلة');
-        addBtn.textContent = 'تمت الإضافة ✓';
-        setTimeout(function () { addBtn.textContent = 'ضيف للطلب'; }, 1600);
-      }
     });
   });
 

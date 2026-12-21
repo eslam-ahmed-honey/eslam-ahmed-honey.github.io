@@ -38,3 +38,5 @@
 .btn-call{vertical-align:middle}
 .contact .btn-call{margin-top:0}
 .contact .btn-big{vertical-align:middle}
+.view-order{display:inline-flex;align-items:center;margin-top:12px;padding:9px 18px;border-radius:999px;background:#fff;border:1.5px solid rgba(201,130,10,.4);color:var(--brown);font-weight:700;text-decoration:none;transition:.2s}
+.view-order:hover{background:var(--gold2);border-color:var(--gold2)}
