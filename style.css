@@ -332,3 +332,17 @@ p{line-height:1.9}
 .hero-badge a:hover{border-bottom-color:#ffd27a}
 @keyframes spulse{0%{box-shadow:0 0 0 0 rgba(125,220,125,.55)}70%{box-shadow:0 0 0 9px rgba(125,220,125,0)}100%{box-shadow:0 0 0 0 rgba(125,220,125,0)}}
 @media(max-width:520px){.hero-badge{font-size:.9rem;padding:8px 14px}}
+
+/* زر تكبير الصور + اللايت بوكس */
+.api-item .g,.api-hero .g{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;line-height:0}
+.lbx{position:fixed;inset:0;z-index:9999;background:rgba(18,12,4,.93);display:flex;align-items:center;justify-content:center;padding:24px}
+.lbx[hidden]{display:none}
+.lbx figure{margin:0;max-width:min(96vw,1200px);max-height:92vh;display:flex;flex-direction:column;align-items:center;gap:10px}
+.lbx img{max-width:100%;max-height:82vh;width:auto;height:auto;border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.lbx figcaption{color:#ffe9bd;font-size:.95rem;text-align:center;line-height:1.6}
+.lbx-x{position:absolute;top:14px;left:14px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:26px;line-height:1;cursor:pointer}
+.lbx-prev,.lbx-next{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:28px;line-height:1;cursor:pointer}
+.lbx-prev{right:14px}
+.lbx-next{left:14px}
+.lbx-x:hover,.lbx-prev:hover,.lbx-next:hover{background:rgba(255,255,255,.26)}
+@media(max-width:520px){.lbx-prev,.lbx-next{width:40px;height:40px;font-size:24px}.lbx-x{width:40px;height:40px;font-size:22px}}
