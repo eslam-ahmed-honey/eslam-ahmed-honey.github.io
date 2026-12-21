@@ -452,3 +452,4 @@ p{line-height:1.9}
 .flow-panel .btn-ghost:hover,.flow-actions .btn-ghost:hover{background:#fffdf6}
 .flow-panel .btn-ghost[disabled]{opacity:.45;cursor:not-allowed}
 .steps .step .t{font-size:.78rem;line-height:1.35}
+.mbar-badge[hidden],.cart-badge[hidden],.nav-cart-count[hidden]{display:none}
