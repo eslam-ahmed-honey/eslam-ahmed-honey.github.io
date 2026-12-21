@@ -141,3 +141,17 @@ details p{padding:0 22px 20px;color:var(--brown2)}
 .types{margin-top:34px;text-align:center}
 .types h3{font-size:1.15rem;margin-bottom:6px;color:var(--brown)}
 .ask{color:var(--amber);font-weight:800}
+
+/* content pages */
+.article h2{margin-top:28px;font-size:1.35rem;color:var(--brown)}
+.article p{font-size:1.06rem;line-height:1.95;margin-bottom:14px}
+.art-list{margin:0 0 18px;padding-inline-start:22px;line-height:1.9}
+.qa{background:#fff;border-radius:16px;padding:18px 20px;margin-bottom:12px;border:1px solid rgba(201,130,10,.18)}
+.qa h2{font-size:1.1rem;margin:0 0 8px;color:var(--brown)}
+.qa p{margin:0;line-height:1.9}
+.arts{display:grid;gap:16px;margin-top:22px}
+@media(min-width:800px){.arts{grid-template-columns:repeat(3,1fr)}}
+.art-card{background:#fff;border-radius:18px;padding:20px;border:1px solid rgba(201,130,10,.18);display:flex;flex-direction:column;gap:8px}
+.art-card h3{font-size:1.05rem;margin:0;color:var(--brown)}
+.art-card p{font-size:.95rem;opacity:.85;margin:0;line-height:1.8}
+.art-card a{color:var(--brown);font-weight:700;text-decoration:underline;margin-top:auto}
