@@ -22,3 +22,5 @@
 .qr-dl{display:inline-block;margin-top:14px;padding:11px 20px;border-radius:999px;border:1.5px solid rgba(201,130,10,.45);color:var(--brown);font-weight:700;text-decoration:none;transition:.2s}
 .qr-dl:hover{background:var(--gold2);border-color:var(--gold2)}
 @media(max-width:640px){.qr-wrap{flex-direction:column;text-align:center;padding:20px 16px}.qr-text{text-align:center}}
+.contact .btn-review{background:var(--brown);color:var(--gold2);border-color:rgba(43,26,10,.25)}
+.contact .btn-review:hover{background:#1a0f05}
