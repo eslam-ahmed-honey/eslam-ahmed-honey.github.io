@@ -59,6 +59,8 @@
     var n = items.reduce(function (s, it) { return s + it.q; }, 0);
     var badge = fab.querySelector('.cart-badge');
     if (n > 0) { badge.hidden = false; badge.textContent = n; } else { badge.hidden = true; }
+    var mbadge = document.querySelector('.mbar-badge');
+    if (mbadge) { if (n > 0) { mbadge.hidden = false; mbadge.textContent = n; } else { mbadge.hidden = true; } }
 
     if (!items.length) {
       body.innerHTML = '<p class="cart-empty">السلة فاضية. اختار الكمية من أي نوع وضيفها للطلب.</p>';
@@ -137,6 +139,8 @@
   });
 
   fab.addEventListener('click', function () { panel.hidden = false; document.body.classList.add('cart-open'); });
+  var mcart = document.querySelector('.mbar-cart');
+  if (mcart) mcart.addEventListener('click', function () { panel.hidden = false; document.body.classList.add('cart-open'); });
   panel.querySelector('.cart-x').addEventListener('click', function () { panel.hidden = true; document.body.classList.remove('cart-open'); });
 
   /* ---------- quantity controls ---------- */
