@@ -12,7 +12,7 @@ h1,h2,h3,h4{font-family:Cairo,sans-serif;font-weight:800;line-height:1.35;color:
 .narrow{width:min(760px,92%)}
 .center{text-align:center}
 /* nav */
-.nav{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;gap:14px;padding:10px 4%;background:rgba(43,26,10,.78);backdrop-filter:blur(10px);color:#fff}
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;gap:14px;white-space:nowrap;padding:10px 4%;background:rgba(43,26,10,.78);backdrop-filter:blur(10px);color:#fff}
 .brand{display:flex;align-items:center;gap:9px;font-family:Cairo;font-weight:800;font-size:1.05rem;margin-inline-end:auto;white-space:nowrap}
 .links{display:none;gap:22px;font-weight:600;font-size:.95rem}
 .links a{opacity:.88;transition:.2s}.links a:hover{opacity:1;color:var(--gold2)}
@@ -306,4 +306,16 @@ p{line-height:1.9}
   .lead{font-size:1.02rem;margin-bottom:20px}
   .cta{gap:10px}
   .cta .btn{flex:1 1 0;min-width:0;padding:14px 16px;font-size:.97rem;white-space:nowrap}
+}
+
+/* nav: keep one line at every width */
+.nav .btn{flex:0 0 auto;white-space:nowrap}
+.links{white-space:nowrap}
+@media(max-width:1180px){.links{gap:16px;font-size:.9rem}.links a:nth-child(6),.links a:nth-child(7),.links a:nth-child(9){display:none}}
+@media(max-width:760px){.nav .btn:not(.btn-ghost){display:none}.nav{padding:10px 4%}.brand{font-size:1rem}}
+/* hero on phones: taller photo, content centred, face in frame */
+@media(max-width:859px){
+  .hero{min-height:min(78svh,660px);align-items:center}
+  .hero-pic img{object-position:50% 16%}
+  .hero-pic::after{background:linear-gradient(180deg,rgba(24,12,2,.5) 0%,rgba(24,12,2,.42) 40%,rgba(24,12,2,.86) 100%)}
 }
