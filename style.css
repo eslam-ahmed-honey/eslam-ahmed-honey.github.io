@@ -40,3 +40,6 @@
 .contact .btn-big{vertical-align:middle}
 .view-order{display:inline-flex;align-items:center;margin-top:12px;padding:9px 18px;border-radius:999px;background:#fff;border:1.5px solid rgba(201,130,10,.4);color:var(--brown);font-weight:700;text-decoration:none;transition:.2s}
 .view-order:hover{background:var(--gold2);border-color:var(--gold2)}
+
+.fb-line{margin:14px 0 0;font-size:.95rem}
+.fb-line a{color:var(--brown);font-weight:700;text-decoration:underline;text-underline-offset:3px}
