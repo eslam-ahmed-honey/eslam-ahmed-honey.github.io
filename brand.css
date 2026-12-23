@@ -97,3 +97,6 @@ body.brandpage .rv.in{opacity:1;transform:none}
 body.brandpage .cart-fab,body.brandpage .fab{opacity:0;pointer-events:none;transition:opacity .4s ease}
 body.brandpage.b-scrolled .cart-fab,body.brandpage.b-scrolled .fab{opacity:1;pointer-events:auto}
 @media(max-width:760px){body.brandpage .cart-fab,body.brandpage .fab{display:none!important}}
+
+/* cart page: the flow already owns the screen, so the floating pills sit on the total */
+body.cartpage .cart-fab,body.cartpage .fab{display:none!important}
