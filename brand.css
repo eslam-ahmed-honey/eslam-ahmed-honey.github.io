@@ -1,5 +1,6 @@
 /* Brand layer — homepage editorial (scoped to body.brand) */
 body.brand{
+  display:block; width:100%;
   --cream:#fbf6ec; --cream2:#f4ecdc; --esp:#2a1b12; --honey:#c8892b; --line:rgba(42,27,18,.14);
   background:var(--cream); color:var(--esp);
 }
