@@ -70,6 +70,7 @@
 <link rel="preload" href="fonts/cairo-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/cairo-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=45">
+<link rel="stylesheet" href="brand.css?v=1">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-MFR267HT0B"></script>
 <script>
@@ -79,7 +80,7 @@ gtag('js', new Date());
 gtag('config', 'G-MFR267HT0B');
 </script>
 </head>
-<body>
+<body class="brand">
 <a class="skip" href="#main">تخطّى إلى المحتوى</a>
 
 <header class="nav" id="top">
@@ -99,81 +100,117 @@ gtag('config', 'G-MFR267HT0B');
 </header>
 
 <main id="main">
-<section class="hero">
-  <div class="hero-bg"></div>
-  <div class="hero-inner">
-   <div class="hero-txt">
-    <p class="eyebrow">من المنحل إلى بيتك</p>
-    <h1>عسل نحل <em>حقيقي</em><br>من مناحل عزة الإسلام</h1>
-    <p class="lead">عسل نحل طبيعي، عسل بالمكسرات، وعسل بالشمع، من منحلنا في البحيرة.</p>
-    <div class="cta">
-      <a class="btn" href="https://wa.me/201066247193?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%B9%D8%B3%D9%84." target="_blank" rel="noopener">
-        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>اطلب دلوقتي</a>
-<a class="btn btn-ghost" href="products.html">شوف المنتجات</a>
-    </div>
-       </div>
-   <figure class="hero-pic">
-    <picture style="display:contents">
-     <source media="(max-width:859px)" srcset="img/islam-hero-m.webp" type="image/webp">
-     <img decoding="async" src="img/islam-hero.webp" alt="إسلام أحمد، صاحب مناحل عزة الإسلام، رافع إطار شمع مليان نحل وسط المنحل" fetchpriority="high" width="1032" height="1290">
-    </picture>
-   </figure>
+
+<section class="b-hero">
+  <picture class="b-hero-img">
+    <source media="(max-width:859px)" srcset="img/islam-hero-m.webp" type="image/webp">
+    <img src="img/islam-hero.webp" alt="إسلام أحمد وسط منحل مناحل عزة الإسلام" fetchpriority="high" width="1032" height="1290">
+  </picture>
+  <div class="b-hero-in">
+    <p class="b-kicker">مناحل عزة الإسلام — محافظة البحيرة</p>
+    <h1>عسل من<br>منحلنا</h1>
+    <p class="b-sub">بنحصد ونصفّي ونعبّي في المنحل، على حسب الموسم والزهرة.</p>
+    <a class="b-down" href="#products">شوف الأنواع <span aria-hidden="true">↓</span></a>
   </div>
-  <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40c240 60 480 60 720 20s480-50 720 0v20H0z" fill="#fff8e7"/></svg>
 </section>
 
-<div class="trust">
-  <div class="wrap trust-in">
-    <span class="tr-i"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l8 4.6v9.8l-8 4.6-8-4.6V7.1z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg> نحل متنقل مع الموسم</span>
-    <span class="tr-i"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l8 4.6v9.8l-8 4.6-8-4.6V7.1z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg> حصاد وتعبئة عندنا في المنحل</span>
-    <span class="tr-i"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l8 4.6v9.8l-8 4.6-8-4.6V7.1z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg> أنواع موسمية على حسب الزهرة</span>
+<section class="b-story">
+  <div class="wrap b-two">
+    <figure class="b-fig rv"><img src="img/api-01.webp" alt="أقراص عسل في خلية من خلايا المنحل" loading="lazy" width="900" height="1100"></figure>
+    <div class="b-txt rv">
+      <p class="b-num">٠١</p>
+      <h2>بيتصفّى على البارد</h2>
+      <p>بنشيل الأقراص بعد ما العسل ينضج في الخلية، وبنصفّيه من الشمع على البارد من غير تسخين، عشان الطعم والرايحة يفضلوا زي ما طلعوا من الخلية.</p>
+    </div>
   </div>
-</div>
+  <div class="wrap b-two b-rev">
+    <figure class="b-fig rv"><img src="img/api-09.webp" alt="تعبئة العسل في برطمانات داخل المنحل" loading="lazy" width="900" height="1100"></figure>
+    <div class="b-txt rv">
+      <p class="b-num">٠٢</p>
+      <h2>بيتعبّى عندنا</h2>
+      <p>التعبئة بتتم في المنحل، والبرطمان بيتقفل ويتحفظ بعيد عن الشمس. الأوزان المتاحة نص كيلو وكيلو.</p>
+    </div>
+  </div>
+</section>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<section class="sec" id="start">
+<section class="b-products" id="products">
   <div class="wrap">
-    <p class="eyebrow dark center">ابدأ من هنا</p>
-    <h2 class="center">كل حاجة في صفحتها</h2>
-    <div class="cards teaser">
-      <article class="card"><div class="cb"><h3><a href="products.html">المنتجات</a></h3><p>أنواع العسل والخلطات، والأسعار في صفحة كل نوع.</p><a class="btn btn-sm" href="products.html">شوف المنتجات</a></div></article>
-      <article class="card"><div class="cb"><h3><a href="khalatat.html">الخلطات</a></h3><p>خلطات بنحضّرها في المنحل، وكل خلطة ليها صفحتها.</p><a class="btn btn-sm" href="khalatat.html">شوف الخلطات</a></div></article>
-      <article class="card"><div class="cb"><h3><a href="manhal.html">المنحل</a></h3><p>صور وفيديو ومقالات وأسئلة عن العسل من المنحل.</p><a class="btn btn-sm" href="manhal.html">شوف المنحل</a></div></article>
-      <article class="card"><div class="cb"><h3><a href="contact.html">تواصل</a></h3><p>ابعتلنا رسالة أو كلّمنا على واتساب.</p><a class="btn btn-sm" href="contact.html">تواصل معانا</a></div></article>
+    <div class="b-head rv">
+      <h2>الأنواع</h2>
+      <a class="b-more" href="products.html">كل المنتجات</a>
+    </div>
+    <div class="b-grid">
+      <a class="b-card rv" href="asal-barsim.html">
+        <div class="b-ph"><img src="img/plain.webp" alt="عسل برسيم" loading="lazy" width="900" height="1125"></div>
+        <h3>عسل برسيم</h3>
+        <p>فاتح وحلو هادي — أول موسم في السنة.</p>
+        <span class="b-price" data-price-pid="barsim"></span>
+      </a>
+      <a class="b-card rv" href="asal-mawalih.html">
+        <div class="b-ph"><img src="img/frame1.webp" alt="عسل موالح" loading="lazy" width="900" height="1125"></div>
+        <h3>عسل موالح</h3>
+        <p>رايحة موالح وطعم مش تقيل.</p>
+        <span class="b-price" data-price-pid="mawalih"></span>
+      </a>
+      <a class="b-card rv" href="asal-habbat-al-baraka.html">
+        <div class="b-ph"><img src="img/blackseed-pour.webp" alt="عسل حبة البركة" loading="lazy" width="900" height="1125"></div>
+        <h3>عسل حبة البركة</h3>
+        <p>غامق، وطعمه فيه مرارة خفيفة.</p>
+        <span class="b-price" data-price-pid="habbat"></span>
+      </a>
+      <a class="b-card rv" href="asal-bil-mokassarat.html">
+        <div class="b-ph"><img src="img/nuts.webp" alt="عسل بالمكسرات" loading="lazy" width="900" height="1125"></div>
+        <h3>عسل بالمكسرات</h3>
+        <p>برطمان زجاج متعبّي مكسرات مغمورة في العسل.</p>
+        <span class="b-price" data-price-pid="nuts"></span>
+      </a>
     </div>
   </div>
 </section>
 
-<section id="contact" class="sec contact">
-  <div class="wrap center">
-    <h2>جاهز تطلب؟</h2>
-    <p class="lead2">كلمنا على واتساب وهنرد عليك.</p>
-    <a class="btn btn-big" href="https://wa.me/201066247193?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%B9%D8%B3%D9%84." target="_blank" rel="noopener">
-      <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>
-      <span>واتساب <bdi dir="ltr">01066247193</bdi></span></a>
-<a class="btn-call" href="tel:+201066247193"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C11 21 3 13 3 3.1c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.2 1z"/></svg><span>اتصل بينا</span> <span class="call-num"><bdi dir="ltr">01066247193</bdi></span></a>
-    <div><a class="btn-review" href="https://g.page/r/CWPH207HH6WvEBM/review" target="_blank" rel="noopener">قيّمنا على جوجل</a></div>
-    <p class="fb-line"><a href="https://www.facebook.com/EslamAhmedSalih.79" target="_blank" rel="noopener">إسلام أحمد صالح على فيسبوك</a></p>
+<section class="b-proof">
+  <div class="wrap b-proof-in">
+    <a href="about.html">عن المنحل</a>
+    <span class="b-dot" aria-hidden="true">·</span>
+    <a href="delivery.html">التوصيل</a>
+    <span class="b-dot" aria-hidden="true">·</span>
+    <span>فودافون كاش · إنستاباي · كاش عند الاستلام</span>
   </div>
 </section>
 
+<section class="b-order" id="order">
+  <div class="wrap b-order-in rv">
+    <p class="b-kicker">الطلب</p>
+    <h2>اطلب البرطمان<br>بتاعك</h2>
+    <p class="b-sub">كلّمنا على واتساب واختار النوع والوزن، أو ابعتلنا رسالة من صفحة التواصل.</p>
+    <div class="b-cta">
+      <a class="b-btn" href="https://wa.me/201066247193?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%B9%D8%B3%D9%84." target="_blank" rel="noopener">واتساب <bdi dir="ltr">01066247193</bdi></a>
+      <a class="b-link" href="contact.html">ابعت رسالة</a>
+      <a class="b-link" href="khalatat.html">الخلطات</a>
+    </div>
+  </div>
+</section>
+
+<script>
+(function () {
+  var els = document.querySelectorAll('.rv');
+  if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+    });
+  }, { rootMargin: '0px 0px -12% 0px', threshold: 0.08 });
+  els.forEach(function (e) { io.observe(e); });
+})();
+document.addEventListener('ps:ready', function () {
+  document.querySelectorAll('[data-price-pid]').forEach(function (el) {
+    var r = window.PS && window.PS.byId[el.getAttribute('data-price-pid')];
+    if (!r) return;
+    if (!r.available) { el.textContent = 'غير متوفر حاليًا'; return; }
+    el.textContent = (r.half ? r.half + ' جنيه نص كيلو' : '') + (r.half && r.kilo ? ' · ' : '') + (r.kilo ? r.kilo + ' جنيه كيلو' : '');
+  });
+});
+</script>
 </main>
 
 <footer class="foot">
