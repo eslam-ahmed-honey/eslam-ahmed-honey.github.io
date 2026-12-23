@@ -192,3 +192,7 @@ h1{letter-spacing:0}
 @media(max-width:420px){.pg-facts{grid-template-columns:1fr 1fr}}
 
 .shop-card .ph{display:block}
+
+/* text must wrap: a stray nowrap on a parent was forcing horizontal overflow on mobile */
+body{white-space:normal}
+.foot p,.foot span,.foot a,.b-card p,.b-txt p{white-space:normal;overflow-wrap:break-word}
