@@ -76,3 +76,16 @@ h2{margin-bottom:10px}
 .teaser .card .cb{padding:20px}
 .teaser .cb p{flex:1}
 .teaser .cb .btn-sm{margin-top:6px}
+
+/* cleanup layer 2 (v35): teaser grid + mobile nav */
+.teaser{grid-template-columns:1fr}
+@media(min-width:620px){.teaser{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:900px){.teaser{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:899px){
+  .nav{padding:8px 3%;gap:8px}
+  .links{display:flex;gap:16px;font-size:.92rem;overflow-x:auto;margin-inline-start:6px;white-space:nowrap}
+  .links::-webkit-scrollbar{display:none}
+  .links a{flex:0 0 auto}
+  .brand span{display:none}
+  .nav .btn-ghost:last-child{display:none}
+}
