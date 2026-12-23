@@ -148,7 +148,7 @@ h1{letter-spacing:0}
 .shop-card .add-cart:active{transform:scale(.985)}
 .shop-card .add-cart.is-added{background:#3f6b2f;color:#fff;box-shadow:none}
 .shop-card .tag{background:rgba(43,26,10,.82)}
-.shop-cart{top:72px;backdrop-filter:blur(6px)}
+.shop-cart{top:auto;bottom:76px;inset-inline-end:20px;backdrop-filter:blur(6px)}
 @media(max-width:520px){
   .shop-card .ph.sq{aspect-ratio:1/1}
   .shop-hero{border-radius:0 0 24px 24px}
@@ -156,7 +156,7 @@ h1{letter-spacing:0}
   .shop-card h3{font-size:1.05rem}
 }
 
-@media(max-width:760px){.shop-cart{bottom:calc(74px + env(safe-area-inset-bottom));inset-inline-end:14px;padding:9px 16px;font-size:.92rem}}
+@media(max-width:760px){.shop-cart{display:none}}
 .sp label{white-space:nowrap;font-size:.82rem;gap:5px}
 .sp b{font-size:.82rem}
 .shop-note{display:none}
