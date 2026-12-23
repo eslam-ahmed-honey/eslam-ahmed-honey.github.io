@@ -48,8 +48,8 @@
 @media(max-width:859px){
 .hero{min-height:auto;display:block}
 .hero-inner{display:flex;flex-direction:column-reverse;width:100%;max-width:none;padding:0 0 34px;gap:0}
-.hero-pic{position:relative;inset:auto;width:100%;height:auto;max-width:none;margin:0;border:0;border-radius:0;aspect-ratio:4/4;box-shadow:none}
+.hero-pic{position:relative;inset:auto;width:100%;height:auto;max-width:none;margin:0;border:0;border-radius:0;aspect-ratio:4/3.85;box-shadow:none}
 .hero-pic img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
 .hero-pic::after{display:none}
-.hero-txt{position:relative;z-index:2;padding:26px 5% 0}
+.hero-txt{position:relative;z-index:2;padding:18px 5% 0}
 }
