@@ -192,6 +192,21 @@
     goStep(3);
   });
 
+
+  /* prices from the Products sheet (js/products-sheet.js) */
+  document.addEventListener('ps:ready', function () {
+    if (!window.PS) return;
+    Object.keys(P).forEach(function (k) {
+      var r = window.PS.byId[k];
+      if (!r) return;
+      if (r.half) P[k].prices.half = r.half;
+      if (r.kilo) P[k].prices.kilo = r.kilo;
+      if (r.name) P[k].name = r.name;
+      if (!r.available) P[k].off = true;
+    });
+    items = load(); renderAdd(); render();
+  });
+
   renderAdd();
   render();
   $('#notes').addEventListener('focus', function () {}, { once: true });
