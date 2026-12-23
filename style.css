@@ -190,3 +190,5 @@ h1{letter-spacing:0}
 .pg-facts div{background:#fffdf6;border:1px solid rgba(201,130,10,.22);border-radius:14px;padding:12px 8px;text-align:center;font-size:.84rem;line-height:1.5}
 .pg-facts b{display:block;color:var(--brown);font-size:.95rem;margin-bottom:2px}
 @media(max-width:420px){.pg-facts{grid-template-columns:1fr 1fr}}
+
+.shop-card .ph{display:block}
