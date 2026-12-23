@@ -70,7 +70,7 @@
 <link rel="preload" href="fonts/cairo-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/cairo-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=46">
-<link rel="stylesheet" href="brand.css?v=6">
+<link rel="stylesheet" href="brand.css?v=7">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-MFR267HT0B"></script>
 <script>
@@ -118,7 +118,7 @@ gtag('config', 'G-MFR267HT0B');
   <div class="wrap b-two">
     <figure class="b-fig rv"><img src="img/api-01.webp" alt="أقراص عسل في خلية من خلايا المنحل" loading="lazy" width="900" height="1100"></figure>
     <div class="b-txt rv">
-      <p class="b-num">٠١</p>
+      <div class="b-step"><span class="b-num" aria-hidden="true">١</span></div>
       <h2>بيتصفّى على البارد</h2>
       <p>بنشيل الأقراص بعد ما العسل ينضج في الخلية، وبنصفّيه من الشمع على البارد من غير تسخين، عشان الطعم والرايحة يفضلوا زي ما طلعوا من الخلية.</p>
     </div>
@@ -126,7 +126,7 @@ gtag('config', 'G-MFR267HT0B');
   <div class="wrap b-two b-rev">
     <figure class="b-fig rv"><img src="img/api-09.webp" alt="تعبئة العسل في برطمانات داخل المنحل" loading="lazy" width="900" height="1100"></figure>
     <div class="b-txt rv">
-      <p class="b-num">٠٢</p>
+      <div class="b-step"><span class="b-num" aria-hidden="true">٢</span></div>
       <h2>بيتعبّى عندنا</h2>
       <p>التعبئة بتتم في المنحل، والبرطمان بيتقفل ويتحفظ بعيد عن الشمس. الأوزان المتاحة نص كيلو وكيلو.</p>
     </div>
@@ -284,5 +284,6 @@ document.getElementById('askForm').addEventListener('submit',function(e){
 <script src="js/lightbox.js?v=1" defer></script>
 <script src="js/products-sheet.js?v=3" defer></script>
 <script src="js/site-stats.js?v=2" defer></script>
+<script>(function(){var b=document.body;function u(){if(window.scrollY>window.innerHeight*0.85){b.classList.add("b-scrolled")}else{b.classList.remove("b-scrolled")}}u();addEventListener("scroll",u,{passive:true});})();</script>
 </body>
 </html>
