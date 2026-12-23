@@ -22,8 +22,10 @@
 
   window.MZ = { get: get, bump: bump };
 
+  var skip = /(stats|messages)\.html$/.test(location.pathname);
   var counted = false;
   try { counted = sessionStorage.getItem('mz_visit') === '1'; } catch (e) {}
+  if (skip) counted = true;
   if (!counted) {
     try { sessionStorage.setItem('mz_visit', '1'); } catch (e) {}
     bump('visits');
