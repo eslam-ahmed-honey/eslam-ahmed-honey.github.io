@@ -53,3 +53,26 @@
 .hero-pic::after{display:none}
 .hero-txt{position:relative;z-index:2;padding:18px 5% 0}
 }
+
+/* ---------- cleanup layer (v34): one spacing scale, fewer borders, calmer cards ---------- */
+:root{--sec-y:clamp(46px,5.5vw,74px);--line:rgba(43,26,10,.09)}
+.sec{padding:var(--sec-y) 0}
+.sec+.sec{padding-top:calc(var(--sec-y) * .8)}
+h2{margin-bottom:10px}
+.sub{margin-bottom:26px}
+.cards{gap:20px}
+.card{box-shadow:0 4px 14px rgba(74,46,18,.08);border-radius:18px}
+.cb{padding:18px 18px 22px;gap:8px}
+.cb p{font-size:.95rem;line-height:1.7}
+.cb .btn-sm{margin-top:2px}
+.ph{border-radius:0}
+.qa,.art-card,.g-card,.rev-empty,.why-i,.flow-card,.order-card{border:1px solid var(--line);box-shadow:none;border-radius:14px}
+.trust-in{gap:8px 22px;padding:14px 0;font-size:.88rem;opacity:.9}
+.foot{padding-top:44px}
+.foot-col a,.foot-col span{opacity:.78}
+.type-links a{border:0;background:#fff;box-shadow:0 2px 8px rgba(74,46,18,.07)}
+.eyebrow{margin-bottom:8px}
+
+.teaser .card .cb{padding:20px}
+.teaser .cb p{flex:1}
+.teaser .cb .btn-sm{margin-top:6px}
