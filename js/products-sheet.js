@@ -23,6 +23,40 @@
 
   function num(v) { var n = parseInt(String(v || '').replace(/[^\d]/g, ''), 10); return isNaN(n) ? null : n; }
 
+
+  /* ---- cart bridge for the shop grid ---- */
+  var CKEY = 'manahil_cart_v1';
+  function cartRead() { try { return JSON.parse(localStorage.getItem(CKEY)) || []; } catch (e) { return []; } }
+  function cartSave(v) { try { localStorage.setItem(CKEY, JSON.stringify(v)); } catch (e) {} }
+  function cartCount() { return cartRead().reduce(function (s, it) { return s + (it.q || 1); }, 0); }
+  function paintCart() {
+    var n = cartCount();
+    var el = document.getElementById('cartCount');
+    if (el) el.textContent = n;
+    [document.querySelector('.nav-cart-count'), document.querySelector('.mbar-badge'), document.querySelector('.cart-badge')].forEach(function (b) {
+      if (!b) return;
+      if (n > 0) { b.hidden = false; b.textContent = n; } else { b.hidden = true; }
+    });
+  }
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest && e.target.closest('.add-cart');
+    if (!btn) return;
+    var card = btn.closest('.shop-card');
+    var pid = btn.getAttribute('data-pid');
+    var picked = card ? card.querySelector('.sp input:checked') : null;
+    var w = picked ? picked.value : 'half';
+    var items = cartRead();
+    var found = null;
+    items.forEach(function (it) { if (it.p === pid && it.w === w) found = it; });
+    if (found) found.q += 1; else items.push({ p: pid, w: w, q: 1 });
+    cartSave(items); paintCart();
+    var old = btn.textContent;
+    btn.textContent = 'اتضاف ✓';
+    setTimeout(function () { btn.textContent = old; }, 1400);
+  });
+  document.addEventListener('DOMContentLoaded', paintCart);
+  paintCart();
+
   function apply() {
     if (!PS.ok) return;
     var ids = Object.keys(PS.byId);
@@ -106,6 +140,28 @@
       });
     }
 
+
+    /* shop cards (products.html) */
+    document.querySelectorAll('.shop-card[data-pid]').forEach(function (card) {
+      var r = PS.byId[card.getAttribute('data-pid')];
+      if (!r) return;
+      var labels = card.querySelectorAll('.sp label');
+      if (labels[0] && r.half) labels[0].querySelector('b').textContent = r.half + ' جنيه';
+      if (labels[1] && r.kilo) labels[1].querySelector('b').textContent = r.kilo + ' جنيه';
+      var ps = card.querySelector('.price-slot');
+      if (ps && r.priceText) ps.textContent = r.priceText;
+      if (!r.available) {
+        card.classList.add('is-off');
+        var ph = card.querySelector('.ph');
+        if (ph && !ph.querySelector('.tag-off')) {
+          var t = document.createElement('span'); t.className = 'tag tag-off'; t.textContent = 'غير متوفر';
+          ph.appendChild(t);
+        }
+        var btn = card.querySelector('.add-cart');
+        if (btn) { btn.textContent = 'غير متوفر'; btn.disabled = true; }
+      }
+    });
+    paintCart();
     document.dispatchEvent(new CustomEvent('ps:ready'));
   }
 

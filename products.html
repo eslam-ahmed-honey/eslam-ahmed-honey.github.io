@@ -26,7 +26,7 @@
 <meta name="geo.placename" content="البحيرة">
 <link rel="preload" href="fonts/cairo-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/cairo-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=35">
+<link rel="stylesheet" href="style.css?v=36">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-MFR267HT0B"></script>
 <script>
@@ -66,73 +66,88 @@ gtag('config', 'G-MFR267HT0B');
 </section>
 <section id="products" class="sec products" style="padding-top:0">
   <div class="wrap">
-    <h2 class="center">أنواع العسل</h2>
-    <div class="cards">
-      <article class="card" data-pid="barsim">
-        <div class="ph"><img decoding="async" src="img/plain.webp" alt="عسل برسيم من مناحل عزة الإسلام" loading="lazy" width="1200" height="900"></div>
+    <div class="shop-top">
+      <a class="shop-cart" href="cart.html">السلة (<span id="cartCount">0</span>)</a>
+      <p class="shop-note">اختار الوزن من الكارت، وبعدها السلة بتجمّع الطلب وتبعته على واتساب.</p>
+    </div>
+    <div class="shop-grid">
+      <article class="card shop-card" data-pid="barsim">
+        <div class="ph sq"><img decoding="async" src="img/plain.webp" alt="عسل برسيم من مناحل عزة الإسلام" loading="lazy" width="1200" height="1200"></div>
         <div class="cb">
           <h3><a href="asal-barsim.html">عسل برسيم</a></h3>
           <p>عسل برسيم من خلايانا وقت موسم البرسيم. لونه فاتح وطعمه حلو هادي.</p>
-          <a class="btn btn-sm" href="https://wa.me/201066247193?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%B9%D8%B3%D9%84%20%D8%A8%D8%B1%D8%B3%D9%8A%D9%85%20%E2%80%94%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84" target="_blank" rel="noopener">اطلب على واتساب</a>
+          <div class="sp" role="radiogroup" aria-label="الوزن">
+          <label><input type="radio" name="w-barsim" value="half" checked><span>نص كيلو</span><b>100 جنيه</b></label>
+          <label><input type="radio" name="w-barsim" value="kilo"><span>كيلو</span><b>200 جنيه</b></label>
+        </div>
+        <button class="btn btn-sm add-cart" type="button" data-pid="barsim">أضف للسلة</button>
         </div>
       </article>
-      <article class="card" data-pid="mawalih">
-        <div class="ph"><img decoding="async" src="img/citrus.webp" alt="عسل موالح من مناحل عزة الإسلام" loading="lazy" width="1200" height="900"></div>
+      <article class="card shop-card" data-pid="mawalih">
+        <div class="ph sq"><img decoding="async" src="img/citrus.webp" alt="عسل موالح من مناحل عزة الإسلام" loading="lazy" width="1200" height="1200"></div>
         <div class="cb">
           <h3><a href="asal-mawalih.html">عسل موالح</a></h3>
           <p>عسل موالح من موسم الموالح.</p>
-          <a class="btn btn-sm" href="https://wa.me/201066247193?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%B9%D8%B3%D9%84%20%D9%85%D9%88%D8%A7%D9%84%D8%AD%20%E2%80%94%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84" target="_blank" rel="noopener">اطلب على واتساب</a>
+          <div class="sp" role="radiogroup" aria-label="الوزن">
+          <label><input type="radio" name="w-mawalih" value="half" checked><span>نص كيلو</span><b>150 جنيه</b></label>
+          <label><input type="radio" name="w-mawalih" value="kilo"><span>كيلو</span><b>300 جنيه</b></label>
+        </div>
+        <button class="btn btn-sm add-cart" type="button" data-pid="mawalih">أضف للسلة</button>
         </div>
       </article>
-      <article class="card" data-pid="habbat">
-        <div class="ph"><img decoding="async" src="img/blackseed.webp" alt="عسل حبة البركة من مناحل عزة الإسلام" loading="lazy" width="1200" height="900"></div>
+      <article class="card shop-card" data-pid="habbat">
+        <div class="ph sq"><img decoding="async" src="img/blackseed.webp" alt="عسل حبة البركة من مناحل عزة الإسلام" loading="lazy" width="1200" height="1200"></div>
         <div class="cb">
           <h3><a href="asal-habbat-al-baraka.html">عسل حبة البركة</a></h3>
           <p>عسل حبة البركة من المنحل.</p>
-          <a class="btn btn-sm" href="https://wa.me/201066247193?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%B9%D8%B3%D9%84%20%D8%AD%D8%A8%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%D9%83%D8%A9%20%E2%80%94%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84" target="_blank" rel="noopener">اطلب على واتساب</a>
+          <div class="sp" role="radiogroup" aria-label="الوزن">
+          <label><input type="radio" name="w-habbat" value="half" checked><span>نص كيلو</span><b>125 جنيه</b></label>
+          <label><input type="radio" name="w-habbat" value="kilo"><span>كيلو</span><b>250 جنيه</b></label>
+        </div>
+        <button class="btn btn-sm add-cart" type="button" data-pid="habbat">أضف للسلة</button>
         </div>
       </article>
-      <article class="card" data-pid="nuts">
-        <div class="ph"><img decoding="async" src="img/nuts.webp" alt="عسل بالمكسرات من مناحل عزة الإسلام" loading="lazy" width="1200" height="900"></div>
+      <article class="card shop-card" data-pid="nuts">
+        <div class="ph sq"><img decoding="async" src="img/nuts.webp" alt="عسل بالمكسرات من مناحل عزة الإسلام" loading="lazy" width="1200" height="1200"></div>
         <div class="cb">
           <h3><a href="asal-bil-mokassarat.html">عسل بالمكسرات</a></h3>
           <p>برطمانات زجاج متعبّأة بمكسرات مشكّلة مغمورة في العسل.</p>
-          <a class="btn btn-sm" href="https://wa.me/201066247193?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%B9%D8%B3%D9%84%20%D8%A8%D8%A7%D9%84%D9%85%D9%83%D8%B3%D8%B1%D8%A7%D8%AA%20%E2%80%94%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84" target="_blank" rel="noopener">اطلب على واتساب</a>
+          <div class="sp" role="radiogroup" aria-label="الوزن">
+          <label><input type="radio" name="w-nuts" value="half" checked><span>نص كيلو</span><b>125 جنيه</b></label>
+          <label><input type="radio" name="w-nuts" value="kilo"><span>كيلو</span><b>250 جنيه</b></label>
         </div>
-      </article></div>
-    <h2 class="center" style="margin-top:44px">خلطات العسل</h2>
-    <p class="sub center">خلطات من تحضيرنا. متوسط السعر ٢٥٠ ج للنص كيلو، والسعر النهائي حسب التركيبة.</p>
-    <div class="cards">
-      <article class="card" data-pid="daaf-jinsi">
-        <div class="ph"><span class="tag">مميزة</span><img decoding="async" src="img/blend-daaf-jinsi.webp" alt="خلطة الضعف الجنسي من مناحل عزة الإسلام" loading="lazy" width="1200" height="900"></div>
+        <button class="btn btn-sm add-cart" type="button" data-pid="nuts">أضف للسلة</button>
+        </div>
+      </article>
+      <article class="card shop-card" data-pid="daaf-jinsi">
+        <div class="ph sq"><span class="tag">مميزة</span><img decoding="async" src="img/blend-daaf-jinsi.webp" alt="خلطة الضعف الجنسي من مناحل عزة الإسلام" loading="lazy" width="1200" height="1200"></div>
         <div class="cb">
           <h3><a href="khalatat.html#daaf-jinsi">خلطة الضعف الجنسي</a></h3>
           <p>خلطة عسل من تحضيرنا، مناسبة للضعف الجنسي وسرعة القذف.</p>
-          <a class="btn btn-sm" href="https://wa.me/201066247193?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AE%D9%84%D8%B7%D8%A9%20%D8%A7%D9%84%D8%B6%D8%B9%D9%81%20%D8%A7%D9%84%D8%AC%D9%86%D8%B3%D9%8A%20%E2%80%94%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84" target="_blank" rel="noopener">اطلب على واتساب</a>
+          <p class="price-slot">متوسط ٢٥٠ ج للنص كيلو — السعر النهائي حسب التركيبة، كلّمنا على واتساب</p>
+        <a class="btn btn-sm" href="https://wa.me/201066247193?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AE%D9%84%D8%B7%D8%A9%20%D8%A7%D9%84%D8%B6%D8%B9%D9%81%20%D8%A7%D9%84%D8%AC%D9%86%D8%B3%D9%8A%20%E2%80%94%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84" target="_blank" rel="noopener">اطلب على واتساب</a>
         </div>
       </article>
-      <article class="card" data-pid="manaa">
-        <div class="ph"><img decoding="async" src="img/blend-manaa.webp" alt="خلطة المناعة من مناحل عزة الإسلام" loading="lazy" width="1200" height="900"></div>
+      <article class="card shop-card" data-pid="manaa">
+        <div class="ph sq"><img decoding="async" src="img/blend-manaa.webp" alt="خلطة المناعة من مناحل عزة الإسلام" loading="lazy" width="1200" height="1200"></div>
         <div class="cb">
           <h3><a href="khalatat.html#manaa">خلطة المناعة</a></h3>
           <p>خلطة عسل من تحضيرنا، بتساعد على دعم المناعة وتنشيط الجسم.</p>
-          <a class="btn btn-sm" href="https://wa.me/201066247193?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AE%D9%84%D8%B7%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B9%D8%A9%20%E2%80%94%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84" target="_blank" rel="noopener">اطلب على واتساب</a>
+          <p class="price-slot">متوسط ٢٥٠ ج للنص كيلو — السعر النهائي حسب التركيبة، كلّمنا على واتساب</p>
+        <a class="btn btn-sm" href="https://wa.me/201066247193?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AE%D9%84%D8%B7%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B9%D8%A9%20%E2%80%94%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84" target="_blank" rel="noopener">اطلب على واتساب</a>
         </div>
       </article>
-      <article class="card" data-pid="daaf-aam">
-        <div class="ph"><img decoding="async" src="img/blend-daaf-aam.webp" alt="خلطة الضعف العام من مناحل عزة الإسلام" loading="lazy" width="1200" height="900"></div>
+      <article class="card shop-card" data-pid="daaf-aam">
+        <div class="ph sq"><img decoding="async" src="img/blend-daaf-aam.webp" alt="خلطة الضعف العام من مناحل عزة الإسلام" loading="lazy" width="1200" height="1200"></div>
         <div class="cb">
           <h3><a href="khalatat.html#daaf-aam">خلطة الضعف العام</a></h3>
           <p>خلطة عسل من تحضيرنا، مناسبة للضعف العام والإجهاد اليومي.</p>
-          <a class="btn btn-sm" href="https://wa.me/201066247193?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AE%D9%84%D8%B7%D8%A9%20%D8%A7%D9%84%D8%B6%D8%B9%D9%81%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85%20%E2%80%94%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84" target="_blank" rel="noopener">اطلب على واتساب</a>
+          <p class="price-slot">متوسط ٢٥٠ ج للنص كيلو — السعر النهائي حسب التركيبة، كلّمنا على واتساب</p>
+        <a class="btn btn-sm" href="https://wa.me/201066247193?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AE%D9%84%D8%B7%D8%A9%20%D8%A7%D9%84%D8%B6%D8%B9%D9%81%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85%20%E2%80%94%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84" target="_blank" rel="noopener">اطلب على واتساب</a>
         </div>
-      </article></div>
-  </div>
-</section>
-<section class="sec" style="text-align:center">
-  <div class="wrap">
-    <p class="sub center">محتاج مساعدة تختار؟ كلّمنا على واتساب.</p>
-    <a class="btn" href="https://wa.me/201066247193?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%85%D8%AD%D8%AA%D8%A7%D8%AC%20%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9%20%D8%A3%D8%AE%D8%AA%D8%A7%D8%B1%20%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D8%B9%D8%B3%D9%84" target="_blank" rel="noopener">كلّمنا على واتساب</a>
+      </article>
+    </div>
+    <p class="center" style="margin-top:26px"><a class="btn btn-ghost shop-wa" href="https://wa.me/201066247193?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%85%D8%AD%D8%AA%D8%A7%D8%AC%20%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9%20%D8%A3%D8%AE%D8%AA%D8%A7%D8%B1%20%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D8%B9%D8%B3%D9%84" target="_blank" rel="noopener">محتاج مساعدة؟ كلّمنا على واتساب</a></p>
   </div>
 </section>
 </main>
@@ -206,7 +221,7 @@ document.getElementById('askForm').addEventListener('submit',function(e){
   <button class="mbar-cart" type="button"><span>السلة</span><span class="mbar-badge" hidden>0</span></button>
 </div>
 <script src="js/lightbox.js?v=1" defer></script>
-<script src="js/products-sheet.js?v=1" defer></script>
+<script src="js/products-sheet.js?v=2" defer></script>
 <script src="js/site-stats.js?v=2" defer></script>
 </body>
 </html>
