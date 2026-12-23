@@ -185,6 +185,7 @@
 
   $('#sendOrder').addEventListener('click', function () {
     if (!items.length) { goStep(1); return; }
+    try { if (window.MZ && window.MZ.bump) window.MZ.bump('orders'); } catch (e) {}
     var url = waLink();
     $('#waAgain').href = url;
     window.open(url, '_blank', 'noopener');

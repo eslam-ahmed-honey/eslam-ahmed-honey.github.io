@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إحصائيات الموقع — خاصة</title>
+<meta name="description" content="">
+
+<meta name="google-site-verification" content="IhqB8qgmXeqQxWQz46N_oKOVqATn9YGCa14D061AYl8">
+
+
+
+
+
+
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2b1a0a">
+<link rel="preload" href="fonts/cairo-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/cairo-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=33">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MFR267HT0B"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-MFR267HT0B');
+</script>
+<meta name="robots" content="noindex,nofollow">
+
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="index.html" aria-label="مناحل عزة الإسلام">
+    <svg viewBox="0 0 40 46" width="30" height="34" aria-hidden="true"><path d="M20 2l17 10v22L20 44 3 34V12z" fill="#e8a317"/><path d="M20 12l8 4.6v9.2L20 30.4l-8-4.6v-9.2z" fill="#2b1a0a"/></svg>
+    <span>مناحل عزة الإسلام</span>
+  </a>
+  <nav class="links" aria-label="التنقل">
+    <a class="nav-cart" href="cart.html">السلة<span class="nav-cart-count" hidden>0</span></a>
+    <a href="index.html#products">المنتجات</a>
+    <a href="about.html">عن المنحل</a>
+    <a href="faq.html">أسئلة</a>
+    <a href="index.html#articles">مقالات</a>
+  </nav>
+  <a class="btn btn-sm btn-ghost" href="en/">English</a>
+  <a class="btn btn-sm btn-ghost" href="index.html">الرئيسية</a>
+</header>
+<main id="main">
+  <section class="wrap" style="padding-block:clamp(84px,12vw,116px) clamp(18px,4vw,34px)">
+    <h1 style="margin-block:0 10px">أرقام الموقع</h1>
+    <p class="small-muted">الصفحة دي خاصة بصاحب المنحل. اللينك بيشتغل بمفتاح، ولو المفتاح مش مظبوط مش هتشوف أرقام.</p>
+    <div id="gate" style="display:none"><p><b>اللينك ناقص أو المفتاح غلط.</b></p></div>
+    <div id="dash" hidden style="display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));margin-block:18px">
+      <div style="border:1px solid rgba(232,163,23,.4);border-radius:14px;padding:14px"><div class="small-muted">الزيارات (إجمالي)</div><div id="v" style="font-size:30px;font-weight:700">—</div></div>
+      <div style="border:1px solid rgba(232,163,23,.4);border-radius:14px;padding:14px"><div class="small-muted">الطلبات (ضغط «ابعتها على واتساب»)</div><div id="o" style="font-size:30px;font-weight:700">—</div></div>
+      <div style="border:1px solid rgba(232,163,23,.4);border-radius:14px;padding:14px"><div class="small-muted">الرسايل (ردود النموذج)</div><div id="m" style="font-size:30px;font-weight:700">—</div></div>
+    </div>
+    <p id="msgLink" hidden><a class="btn btn-sm" href="#" target="_blank" rel="noopener">افتح صندوق الرسايل</a></p>
+    <p class="small-muted">العدّاد من غير كوكيز: كل جلسة تتحسب مرة واحدة. الأرقام إجمالية (مفيش تفصيل يومي).</p>
+    <p class="small-muted"><span id="upd"></span></p>
+<script src="js/site-stats.js?v=1"></script>
+<script>
+(function(){
+  var KEY='b6cfe726933b1301de14a6978e76879d';
+  var SHEET='https://docs.google.com/spreadsheets/d/1osurtTbjjpnbEfY3keDXHuD9JU2eAix8qEj4y5ajQjY/edit';
+  var q=new URLSearchParams(location.search).get('key');
+  if(q!==KEY){document.getElementById('gate').style.display='block';return;}
+  var dash=document.getElementById('dash'); dash.hidden=false;
+  function show(id,v){document.getElementById(id).textContent=(v===null||v===undefined)?'—':v;}
+  if(window.MZ){
+    window.MZ.get('visits').then(function(v){show('v',v);});
+    window.MZ.get('orders').then(function(v){show('o',v);});
+  }
+  if(SHEET && SHEET.indexOf('http')===0){
+    var a=document.getElementById('msgLink'); a.hidden=false; a.querySelector('a').href=SHEET;
+    fetch(SHEET.replace(/\/edit.*$/,'/gviz/tq?tqx=out:json')).then(function(r){return r.text();}).then(function(t){
+      var m=t.match(/setResponse\(([\s\S]*)\)/); if(!m) return;
+      var j=JSON.parse(m[1]); if(j.table && j.table.rows) show('m', j.table.rows.length);
+    }).catch(function(){});
+  }
+  document.getElementById('upd').textContent='آخر تحديث: '+new Date().toLocaleString('ar-EG');
+})();
+</script>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <strong>مناحل عزة الإسلام</strong>
+      <p>عسل نحل طبيعي من منحلنا في محافظة البحيرة. جملة وقطاعي، وبنشحن لكل مصر.</p>
+      <a class="foot-wa" href="https://wa.me/201066247193?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%B9%D8%B3%D9%84." target="_blank" rel="noopener">
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.38A9.9 9.9 0 1 0 12.04 2zm0 1.8a8.1 8.1 0 1 1-4.3 15l-.3-.18-3.1.82.83-3.03-.2-.32A8.1 8.1 0 0 1 12.04 3.8zM8.6 7.3c-.2 0-.5.07-.75.35-.26.28-1 1-1 2.4s1.03 2.8 1.17 3c.14.2 2 3.2 4.95 4.35 2.45.97 2.95.78 3.48.73.53-.05 1.72-.7 1.96-1.38.24-.68.24-1.26.17-1.38-.07-.12-.26-.2-.55-.33-.28-.15-1.7-.84-1.96-.93-.26-.1-.46-.14-.65.14-.2.29-.75.93-.92 1.12-.17.2-.34.22-.62.08-.3-.14-1.2-.44-2.3-1.4-.85-.76-1.42-1.7-1.6-1.98-.16-.28 0-.43.13-.57.13-.13.3-.34.43-.5.14-.17.2-.29.3-.48.1-.2.05-.36-.03-.5-.07-.14-.64-1.55-.88-2.12-.23-.55-.47-.48-.65-.49z"/></svg>
+        <span>واتساب <bdi dir="ltr">01066247193</bdi></span>
+      </a>
+<a class="btn-call" href="tel:+201066247193"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C11 21 3 13 3 3.1c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.2 1z"/></svg><span>اتصل بينا</span> <span class="call-num"><bdi dir="ltr">01066247193</bdi></span></a>
+      <div class="foot-soc">
+        <h4>تابعنا</h4>
+        <a class="soc" href="https://www.facebook.com/EslamAhmedSalih.79" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align:-2px;margin-inline-end:6px"><path fill="currentColor" d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.7-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg>فيسبوك — إسلام أحمد صالح</a>
+      </div>
+      <a class="btn-review" href="https://g.page/r/CWPH207HH6WvEBM/review" target="_blank" rel="noopener">قيّمنا على جوجل</a>
+
+    </div>
+    <nav class="foot-col" aria-label="روابط الموقع">
+      <h4>روابط</h4>
+      <a href="index.html">الرئيسية</a>
+      <a href="index.html#products">المنتجات</a>
+      <a href="delivery.html">التوصيل</a>
+      <a href="wholesale.html">الجملة</a>
+      <a href="about.html">عن المنحل</a>
+      <a href="faq.html">أسئلة شائعة</a>
+      <a href="contact.html">ابعت رسالة</a>
+      <a href="site-map.html">كل حاجة في الموقع</a>
+      <a href="index.html#articles">مقالات</a>
+    </nav>
+    <div class="foot-col">
+      <h4>طرق الدفع</h4>
+      <span>فودافون كاش</span>
+      <span>إنستاباي</span>
+      <span>كاش عند الاستلام</span>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 مناحل عزة الإسلام، جميع الحقوق محفوظة</span>
+    <span>محافظة البحيرة، مصر</span>
+  </div>
+</footer>
+
+<script src="cart.js?v=16" defer></script>
+<div class="mbar" role="group" aria-label="طلب سريع">
+  <a class="mbar-order" href="https://wa.me/201066247193?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%B9%D8%B3%D9%84." target="_blank" rel="noopener">اطلب دلوقتي</a>
+  <button class="mbar-cart" type="button"><span>السلة</span><span class="mbar-badge" hidden>0</span></button>
+</div>
+<script src="js/lightbox.js?v=1" defer></script>
+<script src="js/site-stats.js?v=1" defer></script>
+</body>
+</html>
