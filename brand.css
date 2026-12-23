@@ -21,6 +21,16 @@ body.brand main{overflow-x:hidden}
 .b-down{display:inline-block;margin-top:clamp(24px,4vh,42px);font-size:.86rem;color:var(--cream);border-bottom:1px solid rgba(251,246,236,.45);padding-bottom:4px;transition:border-color .3s,opacity .3s}
 .b-down:hover{border-color:var(--cream);opacity:.9}
 
+@media(min-width:900px){
+  .b-hero{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;min-height:100svh;background:var(--esp)}
+  .b-hero::after{display:none}
+  .b-hero-img{position:relative;inset:auto;order:2;height:100svh}
+  .b-hero-img img{height:100%;object-position:52% 16%;animation:bslow 26s ease-out both}
+  .b-hero-in{order:1;align-self:center;width:auto;margin:0;padding:0 clamp(28px,5vw,80px)}
+  .b-hero h1{font-size:clamp(3rem,6.6vw,6.4rem)}
+  .b-hero .b-sub{opacity:.85}
+}
+
 /* ---------- story ---------- */
 .b-story{padding:clamp(72px,11vw,150px) 0 clamp(20px,4vw,40px)}
 .b-two{display:grid;gap:clamp(26px,5vw,72px);align-items:center;margin-bottom:clamp(64px,9vw,130px)}
