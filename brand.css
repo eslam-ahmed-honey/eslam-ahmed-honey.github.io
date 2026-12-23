@@ -1,12 +1,12 @@
-/* Brand layer — homepage editorial (scoped to body.brand) */
-body.brand{
+/* Brand layer — homepage editorial (scoped to body.brandpage) */
+body.brandpage{
   display:block; width:100%;
   --cream:#fbf6ec; --cream2:#f4ecdc; --esp:#2a1b12; --honey:#c8892b; --line:rgba(42,27,18,.14);
   background:var(--cream); color:var(--esp);
 }
-body.brand .nav{background:rgba(38,24,15,.94);border-bottom:1px solid rgba(251,246,236,.08)}
-body.brand .foot{background:var(--esp)}
-body.brand main{overflow-x:hidden}
+body.brandpage .nav{background:rgba(38,24,15,.94);border-bottom:1px solid rgba(251,246,236,.08)}
+body.brandpage .foot{background:var(--esp)}
+body.brandpage main{overflow-x:hidden}
 
 /* ---------- hero ---------- */
 .b-hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:var(--esp)}
@@ -81,10 +81,10 @@ body.brand main{overflow-x:hidden}
 .b-link:hover{border-color:var(--honey)}
 
 /* ---------- reveal ---------- */
-body.brand .rv{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s ease}
-body.brand .rv.in{opacity:1;transform:none}
+body.brandpage .rv{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s ease}
+body.brandpage .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){
-  body.brand .rv{opacity:1;transform:none;transition:none}
+  body.brandpage .rv{opacity:1;transform:none;transition:none}
   .b-hero-img img{animation:none}
   .b-ph img{transition:none}
 }
