@@ -50,9 +50,10 @@
     items.forEach(function (it) { if (it.p === pid && it.w === w) found = it; });
     if (found) found.q += 1; else items.push({ p: pid, w: w, q: 1 });
     cartSave(items); paintCart();
+    btn.classList.add('is-added');
     var old = btn.textContent;
-    btn.textContent = 'اتضاف ✓';
-    setTimeout(function () { btn.textContent = old; }, 1400);
+    btn.textContent = 'تمت الإضافة ✓';
+    setTimeout(function () { btn.classList.remove('is-added'); btn.textContent = old; }, 1600);
   });
   document.addEventListener('DOMContentLoaded', paintCart);
   paintCart();
