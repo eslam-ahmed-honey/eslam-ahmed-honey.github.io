@@ -7,10 +7,11 @@
     barsim:  { name: 'عسل برسيم',      prices: { half: 100, kilo: 200 }, href: 'asal-barsim.html' },
     mawalih: { name: 'عسل موالح',      prices: { half: 150, kilo: 300 }, href: 'asal-mawalih.html' },
     habbat:  { name: 'عسل حبة البركة', prices: { half: 125, kilo: 250 }, href: 'asal-habbat-al-baraka.html' },
-    nuts:    { name: 'عسل بالمكسرات',  prices: { half: 125, kilo: 250 }, href: 'asal-bil-mokassarat.html' }
+    nuts:    { name: 'عسل بالمكسرات',  prices: { half: 125, kilo: 250 }, href: 'asal-bil-mokassarat.html' },
+    wax:     { name: 'عسل بالشمع',    prices: { half: 125, kilo: 250 }, href: 'asal-bil-shama.html' }
   };
   var W = { half: 'نص كيلو', kilo: 'كيلو' };
-  var ORDER = ['barsim', 'mawalih', 'habbat', 'nuts'];
+  var ORDER = ['barsim', 'mawalih', 'habbat', 'nuts', 'wax'];
   var items = load();
   var step = 1;
 

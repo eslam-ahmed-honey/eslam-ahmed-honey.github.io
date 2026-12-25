@@ -1,7 +1,7 @@
 /* Manahel Azzat al-Islam - cart: badges, add-to-cart, link to the order page */
 (function () {
   var KEY = 'manahil_cart_v1';
-  var P = { barsim: 1, mawalih: 1, habbat: 1, nuts: 1 };
+  var P = { barsim: 1, mawalih: 1, habbat: 1, nuts: 1, wax: 1 };
   var CART_PAGE = 'cart.html';
 
   function read() {
