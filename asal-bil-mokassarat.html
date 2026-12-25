@@ -22,6 +22,12 @@
 <link rel="preload" href="fonts/cairo-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/cairo-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=48">
+<style>
+/* صورة المنتج الحقيقية تظهر كاملة بدون قطع البرطمان أو اللابل */
+.p-hero .p-pic img{max-height:none;height:auto;object-fit:contain}
+.pg-gal .pg-main{max-width:620px;margin-inline:auto}
+.pg-gal .pg-main img{aspect-ratio:1/1;max-height:none}
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -68,7 +74,7 @@
       "name": "عسل بالمكسرات",
       "description": "عسل بالمكسرات من مناحل عزة الإسلام: عسل نحل طبيعي مع لوز وكاجو وجوز في برطمان زجاج. متاح نص كيلو وكيلو.",
       "image": [
-        "https://eslam-ahmed-honey.github.io/img/nuts.webp"
+        "https://eslam-ahmed-honey.github.io/img/nuts-jar.webp"
       ],
       "category": "عسل نحل",
       "brand": {
@@ -195,7 +201,7 @@ gtag('config', 'G-MFR267HT0B');
 
 <section class="sec p-hero">
   <div class="wrap p-grid">
-    <div class="p-pic"><img decoding="async" src="img/nuts.webp" alt="برطمانات عسل بالمكسرات: لوز وكاجو وجوز" width="1200" height="900"></div>
+    <div class="p-pic"><img decoding="async" src="img/nuts-jar.webp" srcset="img/nuts-jar-m.webp 620w, img/nuts-jar.webp 1000w" sizes="(max-width:860px) 92vw, 520px" alt="عسل بالمكسرات — مناحل عزة الاسلام" width="1000" height="1333"></div>
     <div class="p-info">
       <p class="eyebrow dark">منتجات المنحل</p>
       <h1>عسل بالمكسرات</h1>
@@ -238,7 +244,7 @@ gtag('config', 'G-MFR267HT0B');
 <section class="sec" style="padding-top:0">
   <div class="wrap">
     <div class="pg-gal">
-      <figure class="pg-main"><img decoding="async" src="img/nuts.webp" alt="برطمانات عسل بالمكسرات: لوز وكاجو وجوز" width="1100" height="700"></figure><figure class="pg-sub"><img decoding="async" src="img/api-07.webp" alt="الخلايا مرصوصة في أرض المنحل" loading="lazy" width="800" height="800"><figcaption>من جوه المنحل</figcaption></figure><figure class="pg-sub"><img decoding="async" src="img/api-08.webp" alt="الفرّازة وقت استخراج العسل" loading="lazy" width="800" height="800"><figcaption>من جوه المنحل</figcaption></figure>
+      <figure class="pg-main"><img decoding="async" src="img/nuts-jar-card.webp" alt="عسل بالمكسرات — مناحل عزة الاسلام" loading="lazy" width="1000" height="1000"></figure><figure class="pg-sub"><img decoding="async" src="img/api-07.webp" alt="الخلايا مرصوصة في أرض المنحل" loading="lazy" width="800" height="800"><figcaption>من جوه المنحل</figcaption></figure><figure class="pg-sub"><img decoding="async" src="img/api-08.webp" alt="الفرّازة وقت استخراج العسل" loading="lazy" width="800" height="800"><figcaption>من جوه المنحل</figcaption></figure>
     </div>
     <div class="pg-facts">
       <div><b>الأوزان</b>نص كيلو / كيلو</div>
